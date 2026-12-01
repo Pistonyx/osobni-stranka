@@ -1,33 +1,119 @@
 @media (min-width: 40em) {
-  /* TODO */
+  body {
+    padding: 1.5rem;
+    font-size: 1.0625rem;
+  }
+
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  #projekty > h2 {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  body {
+    padding: 2rem;
+    font-size: 1.125rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  body {
+    max-width: 72rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --bg: black;
+    --fg: white;
+  }
+
+  body {
+    background-color: black;
+    color: white;
+  }
+
+  a {
+    color: white;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline-color: white;
+  }
+
+  th,
+  td {
+    border-color: white;
+  }
+
+  footer {
+    border-top-color: white;
+  }
+
+  .skip-link {
+    background-color: white;
+    color: black;
   }
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline-width: 0.25rem;
+    outline-offset: 0.25rem;
+  }
+
+  th,
+  td {
+    border-width: 0.125rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto;
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  *,
+  *::before,
+  *::after {
+    opacity: 1;
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 0.1875rem solid CanvasText;
+    outline-offset: 0.1875rem;
+  }
+
+  th,
+  td {
+    border-color: CanvasText;
+  }
 }
