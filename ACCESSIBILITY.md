@@ -21,11 +21,11 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Stránka přepnula barvy na tmavý podklad, bílé písmo a bílé ohraničení. | Ano |
+| prefers-contrast: more | Zaměřitelné prvky mají tlustší a vzdálenější obrys; tabulkové ohraničení je silnější. | Ano |
+| prefers-reduced-motion: reduce | Posuvná animace a přechody jsou prakticky vypnuté. | Ano |
+| prefers-reduced-transparency: reduce | Prvky jsou úplně neprůhledné a backdrop-filter je vypnutý. | Ano |
+| forced-colors: active | Odkazy a ovládací prvky používají barevnou schéma forced-colors a tabulky mají okraje CanvasText. | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 

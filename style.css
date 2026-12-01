@@ -1,4 +1,17 @@
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
 @media (min-width: 40em) {
+  nav ul {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
   body {
     padding: 1.5rem;
     font-size: 1.0625rem;
@@ -116,12 +129,4 @@
   td {
     border-color: CanvasText;
   }
-}
-/* Sirka okna */
-nav ul {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 0;
-  list-style: none;
 }
