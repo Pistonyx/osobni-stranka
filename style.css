@@ -117,3 +117,11 @@
     border-color: CanvasText;
   }
 }
+/* Sirka okna */
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
