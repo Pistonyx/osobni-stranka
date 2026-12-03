@@ -23,13 +23,14 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 ## Test media rules
 
-| Nastavení | Co jsem při emulaci viděl | V pořádku |
-| --- | --- | --- |
-| prefers-color-scheme: dark | Černé pozadí, bílý text a odkazy; obsah zůstal čitelný | Ano |
-| prefers-contrast: more | Fokus skip linku měl obrys 2,4 px | Při emulaci „more“ má obrys 3,6 px a větší odsazení | Ano |
-| prefers-reduced-motion: reduce | Na stránce nebyl vidět pohyb ani animace | Stránka zůstala statická a použitelná | Ano |
-| prefers-reduced-transparency: reduce | Nebyly vidět průhledné prvky | Stránka zůstala čitelná a použitelná | Ano |
-| forced-colors: active | Text byl žlutý; modrá výplň skip linku se odstranila | Text zůstal čitelný, obrys fokusu byl viditelný a kombinace všech pěti nastavení byla použitelná | Ano |
+| Nastavení | Původní stav | Výsledek při emulaci | Ověřeno |
+| --- | --- | --- | --- |
+| prefers-color-scheme: dark | — | Černé pozadí, bílý text a odkazy; obsah zůstal čitelný | Ano |
+| prefers-contrast: more | Obrys fokusu skip linku měl 2,4 px | Obrys měl 3,6 px a větší odsazení | Ano |
+| prefers-reduced-motion: reduce | — | Na stránce nebyl vidět pohyb ani animace; stránka zůstala použitelná | Ano |
+| prefers-reduced-transparency: reduce | — | Nebyly vidět průhledné prvky; stránka zůstala čitelná a použitelná | Ano |
+| prefers-reduced-data: reduce | — | Emulace zatím neprovedena; pravidlo vypíná CSS obrázky na pozadí, kterých stránka nemá | Neověřeno |
+| forced-colors: active | Text byl žlutý; modrá výplň skip linku se odstranila | Text zůstal čitelný a obrys fokusu byl viditelný; kombinace pěti tehdy emulovaných nastavení byla použitelná | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
