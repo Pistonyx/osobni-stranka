@@ -1,3 +1,11 @@
+:root {
+  --link: navy;
+}
+
+a {
+  color: var(--link);
+}
+
 @media (min-width: 40em) {
   body {
     padding: 1.5rem;
