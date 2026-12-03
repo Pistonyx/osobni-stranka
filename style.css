@@ -129,6 +129,12 @@ nav a {
   }
 }
 
+@media (prefers-reduced-data: reduce) {
+  * {
+    background-image: none;
+  }
+}
+
 @media (forced-colors: active) {
   a:focus-visible,
   button:focus-visible,
